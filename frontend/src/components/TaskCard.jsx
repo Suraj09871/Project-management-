@@ -14,7 +14,14 @@ const TaskCard = ({ task, onEdit, onDelete, onOpenComments, draggable, onDragSta
       className="bg-white rounded-lg border border-slate-200 p-4 mb-3 hover:shadow-sm transition-shadow cursor-grab active:cursor-grabbing"
     >
       <div className="flex items-start justify-between mb-2">
-        <h4 className="font-medium text-slate-800 text-sm">{task.title}</h4>
+        <div>
+          <h4 className="font-medium text-slate-800 text-sm">{task.title}</h4>
+          {task.project?.name && (
+            <span className="inline-block text-[10px] bg-blue-50 text-blue-600 px-1.5 py-0.5 rounded mt-1 font-medium">
+              {task.project.name}
+            </span>
+          )}
+        </div>
         <span
           className={`text-xs px-2 py-0.5 rounded-full font-medium whitespace-nowrap ${statusColors[task.status]}`}
         >

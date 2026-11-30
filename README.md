@@ -1,32 +1,34 @@
 # Project Management Tool (MERN Stack)
 
-## 🚀 Start Here (Quickest Path to Running Locally)
+## 🚀 Quick Start (Running on a New Laptop / Downloaded ZIP)
 
-Your `.env` files are **already created and pre-filled** — you do NOT need to copy `.env.example` again.
+### Method 1: One-Click Run (Windows)
+1. Extract the downloaded ZIP file.
+2. In the project folder, double-click **`start-dev.bat`**.
+3. It will automatically:
+   - Create `.env` files from `.env.example` templates if missing.
+   - Install backend and frontend dependencies (`npm install`).
+   - Start both Backend (Port 5000) and Frontend (Port 5173) in two separate windows.
+4. If this is a fresh setup, open `backend/.env` and ensure your `MONGO_URI` has your database password.
+5. Open **http://localhost:5173** in your browser!
 
-1. Open `backend/.env` in VS Code.
-2. Find this line:
-   ```
-   MONGO_URI=mongodb+srv://surajkr09871_db_user:dspMdtMfPKKvB42z@<your-cluster-url>/project-management-tool?retryWrites=true&w=majority
-   ```
-3. Replace **only** `<your-cluster-url>` with your real Atlas cluster address (find it in Atlas: click **Connect** on your cluster → **Drivers** → copy the part like `cluster0.ab1cd.mongodb.net`).
-4. Save the file.
-5. In VS Code terminal:
+### Method 2: Manual Terminal Setup
+1. **Setup Environment Files**:
+   - In `backend/`: copy `.env.example` to `.env` and fill in your `MONGO_URI`.
+   - In `frontend/`: copy `.env.example` to `.env`.
+2. **Terminal 1 (Backend)**:
    ```bash
    cd backend
    npm install
    npm run dev
    ```
-   You should see `MongoDB Connected: ...`
-6. Open a **second terminal**:
+3. **Terminal 2 (Frontend)**:
    ```bash
    cd frontend
    npm install
    npm run dev
    ```
-7. Open **http://localhost:5173** in your browser and register an account.
-
-That's it. Everything below is reference documentation (full feature list, API docs, deployment steps) if you need it later.
+4. Open **http://localhost:5173** in your browser.
 
 > Note: `backend/.env` and `frontend/.env` contain real config and are already `.gitignore`d — never commit them to GitHub. The `.env.example` files are just templates for reference, kept for anyone re-cloning the repo fresh.
 

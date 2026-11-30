@@ -23,7 +23,17 @@ const Navbar = ({ onMenuClick }) => {
           <MdMenu size={24} />
         </button>
         <h1 className="text-lg font-semibold text-slate-800">
-          Welcome back{user?.name ? `, ${user.name}` : ""}
+          Welcome back
+          {user?.name ? (
+            <span
+              onClick={() => navigate("/profile")}
+              className="text-blue-600 cursor-pointer hover:underline ml-1"
+            >
+              {user.name}
+            </span>
+          ) : (
+            ""
+          )}
         </h1>
       </div>
 

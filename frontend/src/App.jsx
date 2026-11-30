@@ -5,6 +5,7 @@ import Dashboard from "./pages/Dashboard";
 import Projects from "./pages/Projects";
 import ProjectDetails from "./pages/ProjectDetails";
 import KanbanBoard from "./pages/KanbanBoard";
+import Profile from "./pages/Profile";
 import Layout from "./components/Layout";
 import ProtectedRoute from "./components/ProtectedRoute";
 
@@ -20,6 +21,7 @@ function App() {
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/:id" element={<ProjectDetails />} />
           <Route path="/kanban" element={<KanbanBoard />} />
+          <Route path="/profile" element={<Profile />} />
         </Route>
       </Route>
 
@@ -29,3 +31,4 @@ function App() {
 }
 
 export default App;
+

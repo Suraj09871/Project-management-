@@ -4,6 +4,7 @@ import {
   MdFolder,
   MdViewKanban,
   MdClose,
+  MdPerson,
 } from "react-icons/md";
 
 const Sidebar = ({ isOpen, closeSidebar }) => {
@@ -68,10 +69,22 @@ const Sidebar = ({ isOpen, closeSidebar }) => {
             <MdViewKanban size={20} />
             Kanban Board
           </NavLink>
+
+          <NavLink
+            to="/profile"
+            onClick={closeSidebar}
+            className={({ isActive }) =>
+              `${linkClasses} ${isActive ? activeClasses : inactiveClasses}`
+            }
+          >
+            <MdPerson size={20} />
+            Profile
+          </NavLink>
         </nav>
       </aside>
     </>
   );
 };
+
 
 export default Sidebar;
